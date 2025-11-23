@@ -8,9 +8,9 @@ Both planners build a Kinodynamic Rapidly-Exploring Random Tree (KRRT) to explor
 
 Please explore the following wiki pages for full documentation:
 
-- [System Overview](System-Overview.md)
-- [Planner Architecture](Planner-Architecture.md)
-- [Parameters](Parameters.md)
-- [Simulation Setup](Simulation-Setup.md)
-- [Topics, Services & Interfaces](Topics-Services-Interfaces.md)
-- [Credits](Credits.md)
+- [System Overview](System-Overview)
+- [Planner Architecture](Planner-Architecture)
+- [Parameters](Parameters)
+- [Simulation Setup](Simulation-Setup)
+- [Topics, Services & Interfaces](Topics-Services-Interfaces)
+- [Credits](Credits)
